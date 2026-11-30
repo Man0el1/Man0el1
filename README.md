@@ -1,9 +1,9 @@
-Hello! I'm Manoel Geremias, a web developer currently in the 6th semester of Computer Science course.<br>
+Hello! I'm Manoel Geremias, a web developer currently in the 8th semester of Computer Science course.<br>
 Currently using my Github for learning purposes and showcasing projects.
 
 #-----------------
 
-Olá! Sou o Manoel Geremias, um desenvolvedor web atualmente no 6° Semestre no curso de Ciências da Computação<br>
+Olá! Sou o Manoel Geremias, um desenvolvedor web atualmente no 8° Semestre no curso de Ciências da Computação<br>
 Atualmente estou utilizando meu Github para aprendizado e mostra de projetos.
 
 
